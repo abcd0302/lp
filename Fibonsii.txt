@@ -1,0 +1,27 @@
+#recursive
+
+def fibonsii(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonsii(n-1) + fibonsii(n-2)
+n = int(input("Enter the no"))
+for i in range(n):
+    print(fibonsii(i))         
+      
+#non - recursive
+
+no = int(input("enter the no"))
+n1,n2 = 0,1
+count = 0
+if n <= 0:
+    print("invalid input")
+elif n == 1:
+    print(n1)
+else:
+    while count < no:
+        print(n1)
+        nth = n1+n2
+        n1=n2
+        n2=nth
+        count+=1
